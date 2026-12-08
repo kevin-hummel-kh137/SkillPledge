@@ -18,7 +18,8 @@ On the first start in Development it creates the database and adds demo data
 
 1. Start **Docker Desktop** and wait for "Engine running".
 2. Create the SQL Server container once (replace `[PASSWORD]` with your own strong password –
-   at least 8 characters with upper and lower case letters, a digit and a symbol):
+   at least 8 characters with upper and lower case letters, a digit and a symbol;
+   do not use `;`, `'` or `!`, because they break the connection string or the zsh command):
 
    ```zsh
    docker run --platform linux/amd64 -e 'ACCEPT_EULA=Y' -e 'MSSQL_SA_PASSWORD=[PASSWORD]' \
